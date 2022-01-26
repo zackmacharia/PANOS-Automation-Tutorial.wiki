@@ -31,7 +31,7 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
     from panos import panorama
 
     # Instantiate a panorama specifying the hostname and credentials; this also initiates a connection to the panorama
-    pano = panorama.Panorama(hostname="192.168.0.1", api_username="admin", api_password="admin")
+    pano = panorama.Panorama(hostname="172.16.0.1", api_username="admin", api_password="admin")
     # This command runs the "show system info" command and prints the output to the screen just to show that the login works
     print(pano.op('show system info', xml=True))
 
