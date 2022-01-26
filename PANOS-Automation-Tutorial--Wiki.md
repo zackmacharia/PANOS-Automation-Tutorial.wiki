@@ -1,0 +1,37 @@
+# Welcome to the PANOS-Automation-Tutorial Wiki!
+
+Disclaimer
+This WIKI aims to provide instructions on how to use the Palo Alto Networks PAN-OS SDK for Python. Visit https://pan-os-python.readthedocs.io/en/latest/readme.html for the official documentation and instructions on how to install the SDK. This WIKI is not the official documentation but rather aim to show examples on how to use the SDK.
+
+## Understanding PAN Python SDK
+
+PAN-OS SDK for python is a package to help interact with the Palo Alto Networks devices without the need to understand the XML schema used to store configuration objects. The SDK mimics the CLI and GUI functionality.
+
+To use the SDK you will first need to install it: `pip install pan-os-python`
+
+Verify the SDK is installed by running the command: `pip freeze`. If successfully installed you will see similar entries:
+ *  **pan-os-python==1.6.0**
+ *  **pan-python==0.16.0**.    
+
+Note our version number might be different from the ones shown.
+
+Once the SDK is installed it's ready to use. Now let's move to actually using it!
+
+### Login into Firewall Using Username and Password
+
+    from panos import firewall
+
+    # Instantiate a firewall specifying the hostname and credentials; this also initiates a connection to the firewall
+    fw = firewall.Firewall(hostname="192.168.0.1", api_username="admin", api_password="admin")
+    # This command runs the "show system info" command and prints the output to the screen just to show that the login works
+    print(fw.op('show system info', xml=True))
+
+### Login into Panorama Using Username and Password
+
+    from panos import panorama
+
+    # Instantiate a panorama specifying the hostname and credentials; this also initiates a connection to the panorama
+    pano = panorama.Panorama(hostname="192.168.0.1", api_username="admin", api_password="admin")
+    # This command runs the "show system info" command and prints the output to the screen just to show that the login works
+    print(pano.op('show system info', xml=True))
+
