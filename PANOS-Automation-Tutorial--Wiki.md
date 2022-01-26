@@ -23,8 +23,14 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
 
     # Instantiate a firewall specifying the hostname and credentials; this also initiates a connection to the firewall
     fw = firewall.Firewall(hostname="192.168.0.1", api_username="admin", api_password="admin")
-    # This command runs the "show system info" command and prints the output to the screen just to show that the login works
-    print(fw.op('show system info', xml=True))
+
+### Login into a Firewall VSYS Using Username and Password
+
+    from panos import firewall
+
+    # Instantiate a firewall specifying the hostname and credentials; this also initiates a connection to the firewall
+    vsys = firewall.Firewall(hostname="192.168.0.1", api_username="admin", api_password="admin", vsys="vsys4")
+    
 
 ### Login into Panorama Using Username and Password
 
@@ -32,6 +38,8 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
 
     # Instantiate a panorama specifying the hostname and credentials; this also initiates a connection to the panorama
     pano = panorama.Panorama(hostname="172.16.0.1", api_username="admin", api_password="admin")
-    # This command runs the "show system info" command and prints the output to the screen just to show that the login works
-    print(pano.op('show system info', xml=True))
+ 
+
+TIP: Once you have logged into the firewall it's best practice to run a command just to test that all is well. For example: 
+    print(fw.op('show system info', xml=True))
 
