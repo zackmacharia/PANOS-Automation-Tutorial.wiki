@@ -1,8 +1,3 @@
-# Welcome to the PANOS-Automation-Tutorial Wiki!
-
-Disclaimer
-This WIKI aims to provide instructions on how to use the Palo Alto Networks PAN-OS SDK for Python. Visit https://pan-os-python.readthedocs.io/en/latest/readme.html for the official documentation and instructions on how to install the SDK. This WIKI is not the official documentation but rather aim to show examples on how to use the SDK.
-
 ## Understanding PAN Python SDK
 
 PAN-OS SDK for python is a package to help interact with the Palo Alto Networks devices without the need to understand the XML schema used to store configuration objects. The SDK mimics the CLI and GUI functionality.
