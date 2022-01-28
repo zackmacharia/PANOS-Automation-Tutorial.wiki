@@ -12,6 +12,8 @@ Note our version number might be different from the ones shown.
 
 Once the SDK is installed it's ready to use. Now let's move to actually using it!
 
+## Firewall Authentication
+
 ### Login into Firewall Using Username and Password
 
     from panos import firewall
