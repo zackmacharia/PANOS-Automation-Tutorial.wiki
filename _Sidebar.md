@@ -6,9 +6,3 @@
   * [Panorama Authentication](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/PAN-Python-SDK#panorama-authentication)
 
 
-* Authentication
-
-* Panorama
-
-* Firewall
-
