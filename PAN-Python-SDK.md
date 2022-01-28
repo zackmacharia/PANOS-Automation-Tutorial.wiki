@@ -14,7 +14,7 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
 
 ## Firewall Authentication
 
-### Login into Firewall Using Username and Password
+### Login into a Firewall Using Username and Password
 
     from panos import firewall
 
@@ -28,7 +28,7 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
     # Instantiate a firewall specifying the hostname and credentials; this also initiates a connection to the firewall
     vsys = firewall.Firewall(hostname="192.168.0.1", api_username="admin", api_password="admin", vsys="vsys4")
 
-### Login into Firewall Using API Key
+### Login into a Firewall Using API Key
 
     from panos import firewall
 
@@ -45,7 +45,7 @@ Once the SDK is installed it's ready to use. Now let's move to actually using it
     pano = panorama.Panorama(hostname="172.16.0.1", api_username="admin", api_password="admin")
 
 
-### Login into Panorama API Key
+### Login into Panorama Using API Key
 
     from panos import panorama
 
