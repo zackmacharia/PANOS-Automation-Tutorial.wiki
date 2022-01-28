@@ -5,7 +5,6 @@
 
   * Panorama Authentication
 
-  * VSYS Authentication
 
 * Authentication
 
