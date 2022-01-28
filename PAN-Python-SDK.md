@@ -1,4 +1,4 @@
-## Understanding PAN Python SDK
+## PAN Python SDK Installation
 
 PAN-OS SDK for python is a package to help interact with the Palo Alto Networks devices without the need to understand the XML schema used to store configuration objects. The SDK mimics the CLI and GUI functionality.
 
