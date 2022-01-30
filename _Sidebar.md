@@ -8,4 +8,7 @@
   * [Panorama Authentication](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/PAN-Python-SDK#panorama-authentication)
 * [Interacting with Panorama](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama)
 
+  * [Creating a new Device Group](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-device-group-to-panorama)
+  * [Creating a new Template](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-template-to-panorama)
+
 
