@@ -15,3 +15,5 @@ Refer to the code and output file [here](https://github.com/zackmacharia/PANOS-A
 ###  Adding a Device Group to Panorama
 Refer to the code and output file [here](https://github.com/zackmacharia/PANOS-Automation-Tutorial/tree/main/PALO-AUTOMATION-PYTHON/Examples/NewDG) on how to create a device group using pan-os-python. Notice that _**shared**_ is the parent DG for this newly created DG.
 
+###  Panorama Commit
+Refer to the code and output file [here](https://github.com/zackmacharia/PANOS-Automation-Tutorial/tree/main/PALO-AUTOMATION-PYTHON/Examples/PanoramaCommit) on how to commit to Panorama using pan-os-python.
