@@ -14,6 +14,8 @@
   * [Creating a new Device Group](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-device-group-to-panorama)
   * [Panorama Commit ](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#panorama-commit)
 
+* [Operational Commands]
+
 
 
 
