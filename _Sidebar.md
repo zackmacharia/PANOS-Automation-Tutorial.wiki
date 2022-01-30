@@ -12,5 +12,9 @@
   * [Creating a new Template](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-template-to-panorama)
   * [Creating a new Template Stack](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-template-stack-to-panorama)
   * [Creating a new Device Group](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#adding-a-device-group-to-panorama)
+  * [Panorama Commit ](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#panorama-commit)
+
+
+
 
 
