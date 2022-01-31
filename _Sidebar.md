@@ -15,6 +15,7 @@
   * [Panorama Commit ](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Interacting-with-Panorama#panorama-commit)
 
 * [Operational Commands](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Operational-Commands)
+  * [Show Clock](https://github.com/zackmacharia/PANOS-Automation-Tutorial/wiki/Operational-Commands#show-clock-example)
 
 
 
